@@ -8,15 +8,15 @@
 
 ## Overview
 
-RAG is a lightweight, data-efficient framework for the inverse design of metamaterials with complex functional response requirements. Unlike neural-network-based approaches, RAG leverages random forests to:
+Metamaterials design for advanced functionality often hinges on the inverse design of nonlinear and condition-dependent responses, which are described by continuous functions. Most existing design methods focus on vector-valued responses (e.g., stiffness and bandgap properties), while inverse design of functional responses remains challenging due to their high-dimensionality, the complexity of accommodating design requirements in inverse-design frameworks, and the potential non-existence or non-uniqueness of feasible solutions. Although generative design approaches have shown promise, they are often data-hungry, rely on heuristic handling of design requirements, and may generate infeasible designs due to the lack of uncertainty quantification.
 
-- **Predict high-dimensional functional responses** (e.g., band diagrams, stress-strain curves) in a discretization-invariant manner with small datasets.
-- **Estimate design likelihood** directly conditioned on flexible design requirements, using the random forest ensemble as a natural uncertainty quantifier.
-- **Generate diverse feasible designs** by sampling from the likelihood distribution via Metropolis-Hastings MCMC, addressing the one-to-many inverse mapping problem.
+To address these challenges, we introduce **RAG** (a **R**Andom-forest-based **G**enerative approach). By leveraging the small-data compatibility of random forests and reformulating the forward mapping, RAG enables data-efficient and discretization-invariant predictions of high-dimensional functional responses. During inverse design, RAG estimates the likelihood of a design directly conditioned on the design requirement, which can be flexibly specified. The likelihood estimated through the ensemble quantifies the trustworthiness of generated designs while reflecting the relative difficulty across different requirements. The one-to-many mapping is addressed through single-shot design generation by sampling from the conditional likelihood.
 
-We demonstrate RAG on two metamaterial case studies:
-1. **Acoustic metamaterials** — designing structures with prescribed partial passbands/stopbands (~500 training samples).
-2. **Mechanical metamaterials** — targeting snap-through responses; RAG achieves competitive performance using only **40% of the training data** required by neural networks (~1,057 samples).
+We demonstrate RAG on:
+1. **Acoustic metamaterials** with prescribed partial passbands/stopbands (~500 training samples).
+2. **Mechanical metamaterials** with targeted snap-through responses — RAG achieves competitive performance using only **40% of the training data** required by neural networks (~1,057 samples), benchmarked against neural networks on a public mechanical metamaterial dataset with nonlinear stress-strain relations.
+
+Overall, RAG provides a lightweight, trustworthy pathway to inverse design involving functional responses, expensive simulations, and complex design requirements, beyond metamaterials.
 
 ---
 
