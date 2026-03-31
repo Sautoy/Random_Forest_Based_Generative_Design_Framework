@@ -1,0 +1,13 @@
+Training Time: 60.29s
+
+=== Training Set (In-sample) ===
+Train MSE: 0.0108
+Train MAE: 0.0647
+Train MAPE: 0.0016
+Train R2: 1.0000
+
+=== Testing Set (Generalization) ===
+Test MSE: 0.4839
+Test MAE: 0.4385
+Test MAPE: 0.0102
+Test R2: 0.9988

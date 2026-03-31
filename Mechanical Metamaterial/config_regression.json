@@ -1,0 +1,9 @@
+{
+    "training_data_path": "dataset_mechanical_metamaterial/stress_strain_training_data.csv",
+    "testing_data_path": "dataset_mechanical_metamaterial/stress_strain_testing_data.csv",
+    "design_variable_names": ["L", "w", "alpha", "num_vert", "num_hori"],
+    "num_estimators": 100,
+    "max_depth": 25,
+    "group_size": 30,
+    "final_training_fraction": 0.4
+}

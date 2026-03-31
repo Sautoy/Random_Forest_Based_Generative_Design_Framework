@@ -1,0 +1,28 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Trained model artifacts (too large for git; re-train by running rf_forward.ipynb, ~60s)
+*.joblib
+*.pkl
+*.pickle
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Intermediate outputs generated during runs
+rf_depth.csv
+results_summary.csv
+stress_strain_training_data_fraction_*.csv
+train_fraction_*.xlsx
+
+# Excel duplicates of tracked CSV files
+*.xlsx
+
+# Claude Code internal state
+.claude/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
