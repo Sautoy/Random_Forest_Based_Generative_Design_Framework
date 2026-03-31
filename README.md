@@ -10,7 +10,7 @@
 
 Metamaterials design for advanced functionality often hinges on the inverse design of nonlinear and condition-dependent responses, which are described by continuous functions. Most existing design methods focus on vector-valued responses (e.g., stiffness and bandgap properties), while inverse design of functional responses remains challenging due to their high-dimensionality, the complexity of accommodating design requirements in inverse-design frameworks, and the potential non-existence or non-uniqueness of feasible solutions. Although generative design approaches have shown promise, they are often data-hungry, rely on heuristic handling of design requirements, and may generate infeasible designs due to the lack of uncertainty quantification.
 
-To address these challenges, we introduce **RAG** (a **R**Andom-forest-based **G**enerative approach). By leveraging the small-data compatibility of random forests and reformulating the forward mapping, RAG enables data-efficient and discretization-invariant predictions of high-dimensional functional responses. During inverse design, RAG estimates the likelihood of a design directly conditioned on the design requirement, which can be flexibly specified. The likelihood estimated through the ensemble quantifies the trustworthiness of generated designs while reflecting the relative difficulty across different requirements. The one-to-many mapping is addressed through single-shot design generation by sampling from the conditional likelihood.
+To address these challenges, we introduce **RAG** (a **RA**ndom-forest-based **G**enerative approach). By leveraging the small-data compatibility of random forests and reformulating the forward mapping, RAG enables data-efficient and discretization-invariant predictions of high-dimensional functional responses. During inverse design, RAG estimates the likelihood of a design directly conditioned on the design requirement, which can be flexibly specified. The likelihood estimated through the ensemble quantifies the trustworthiness of generated designs while reflecting the relative difficulty across different requirements. The one-to-many mapping is addressed through single-shot design generation by sampling from the conditional likelihood.
 
 We demonstrate RAG on:
 1. **Acoustic metamaterials** with prescribed partial passbands/stopbands (~500 training samples).
@@ -37,7 +37,7 @@ Overall, RAG provides a lightweight, trustworthy pathway to inverse design invol
 ├── Mechanical Metamaterial/
 │   ├── Data_processing.ipynb          # Preprocess raw data for RF training
 │   ├── rf_forward.ipynb               # Step 1: Train RF surrogate (forward model)
-│   ├── rf_inverse_by_forward_regression.ipynb  # Step 2: Inverse design via MCMC
+│   ├── rf_inverse.ipynb               # Step 2: Inverse design via MCMC
 │   ├── inverse.py                     # MCMC and likelihood functions
 │   ├── forward.py                     # Forward prediction utilities
 │   ├── utils.py                       # Stress-strain property extraction
